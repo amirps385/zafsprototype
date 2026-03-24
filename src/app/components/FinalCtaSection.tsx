@@ -3,7 +3,7 @@ import { motion, useScroll, useTransform } from "motion/react";
 import { Check, Calendar, MessageCircle, Phone, ArrowRight } from "lucide-react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
 import { Button } from "./ui/button";
-const tripAdvisorLogo = "https://placehold.co/100x100?text=TripAdvisor";
+import tripAdvisorLogo from "../../assets/tripadvisorgreenawardchoice.png";
 const ctaBgImage = "https://placehold.co/800x400?text=CTA+Bg";
 
 const customEasing = [0.16, 1, 0.3, 1] as [number, number, number, number];

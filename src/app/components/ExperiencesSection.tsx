@@ -6,7 +6,7 @@ import Slider from "react-slick";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 
-const bgImage = "https://placehold.co/800x400?text=Background";
+import bgImage from "../../assets/wheat.png";
 
 type Category = "All Experiences" | "Safari Adventures" | "Kilimanjaro Treks" | "Zanzibar Escapes";
 

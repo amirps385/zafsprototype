@@ -1,9 +1,9 @@
 import React, { useState, useEffect } from "react";
 import { Calendar } from "lucide-react";
 
-const tripadvisorIcon = "https://placehold.co/100x100?text=TripAdvisor";
-const googleLogo = "https://placehold.co/100x100?text=Google";
-const tripadvisorAwardLogo = "https://placehold.co/100x100?text=TripAdvisor+Award";
+import tripadvisorIcon from "../../assets/tripadvisorlogo.png";
+import googleLogo from "../../assets/googlelogo.png";
+import tripadvisorAwardLogo from "../../assets/tripadvisorgreenawardchoice.png";
 
 // ─── SHARED STYLES ──────────────────────────────────────────────
 
@@ -171,7 +171,7 @@ function DesktopLeadCapture() {
         <img 
           src={tripadvisorAwardLogo} 
           alt="Tripadvisor Choice Awards 2025" 
-          style={{ height: 72, filter: "brightness(0) invert(1)", opacity: 0.95 }} 
+          style={{ height: 72, opacity: 0.95 }} 
         />
         <div style={{ display: "flex", flexDirection: "column", gap: 10, alignItems: "center" }}>
           <h2
@@ -185,6 +185,9 @@ function DesktopLeadCapture() {
           >
             Plan Your Dream Trip in 30 Seconds
           </h2>
+          <p style={{ fontFamily: FONT.dm, fontSize: "clamp(15px, 3vw, 16px)", color: COLOR.white, opacity: 0.85, textAlign: "center", maxWidth: 480, margin: "0 0 16px 0" }}>
+            Tell us who’s traveling and when you’re arriving — and unlock a personalized plan crafted just for you.
+          </p>
           <InlineTrust />
         </div>
       </div>
@@ -270,7 +273,7 @@ function MobileLeadCapture() {
         <img 
           src={tripadvisorAwardLogo} 
           alt="Tripadvisor Choice Awards 2025" 
-          style={{ height: 64, filter: "brightness(0) invert(1)", opacity: 0.95 }} 
+          style={{ height: 64, opacity: 0.95 }} 
         />
         <h2
           style={{
@@ -284,6 +287,9 @@ function MobileLeadCapture() {
         >
           Plan Your Dream Trip in 30 Seconds
         </h2>
+        <p style={{ fontFamily: FONT.dm, fontSize: 14, color: COLOR.white, opacity: 0.85, textAlign: "center", margin: 0, marginTop: 8 }}>
+          Tell us who’s traveling and when you’re arriving — and unlock a personalized plan crafted just for you.
+        </p>
       </div>
 
       {/* Trust line */}

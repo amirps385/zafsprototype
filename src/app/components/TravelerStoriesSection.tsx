@@ -2,8 +2,8 @@ import React, { useState, useEffect, useRef } from "react";
 import { motion, useInView } from "motion/react";
 import { Star, CheckCircle2 } from "lucide-react";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
-const tripadvisorLogo = "https://placehold.co/100x100?text=TripAdvisor";
-const googleLogo = "https://placehold.co/100x100?text=Google";
+import tripadvisorLogo from "../../assets/tripadvisorlogo.png";
+import googleLogo from "../../assets/googlelogo.png";
 
 const customEasing = [0.16, 1, 0.3, 1] as [number, number, number, number];
 

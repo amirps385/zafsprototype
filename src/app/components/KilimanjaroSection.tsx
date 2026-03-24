@@ -4,8 +4,8 @@ import { ArrowRight } from "lucide-react";
 
 import { Button } from "./ui/button";
 
-const skyImg = "https://placehold.co/800x400?text=Sky";
-const kilimanjaroImg = "https://placehold.co/800x400?text=Kilimanjaro";
+import skyImg from "../../assets/sky.png";
+import kilimanjaroImg from "../../assets/mountain.png";
 const combinedImg = "https://placehold.co/800x400?text=Combined";
 
 export function KilimanjaroSection() {
@@ -253,10 +253,15 @@ export function KilimanjaroSection() {
           className="absolute z-30 pointer-events-none shadow-[0_20px_50px_rgba(0,0,0,0.3)] overflow-hidden bg-[#7aaad0]"
         >
           <img 
-            src={combinedImg}
-            alt="Kilimanjaro Complete View"
-            className="w-full h-full object-cover"
+            src={skyImg}
+            alt="Sky Background"
+            className="absolute inset-0 w-full h-full object-cover"
             style={{ objectPosition: 'center 40%' }} 
+          />
+          <img 
+            src={kilimanjaroImg}
+            alt="Mountain Foreground"
+            className="absolute bottom-0 w-full h-[85%] object-cover object-bottom"
           />
         </motion.div>
 

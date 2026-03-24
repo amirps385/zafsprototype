@@ -13,8 +13,8 @@ import { BlogSection } from "../components/BlogSection";
 import { FinalCtaSection } from "../components/FinalCtaSection";
 import { Footer } from "../components/Footer";
 import { StickyNav } from "../components/StickyNav";
-const tripadvisorLogo = "https://placehold.co/100x100?text=TripAdvisor";
-const googleLogo = "https://placehold.co/100x100?text=Google";
+import tripadvisorLogo from "../../assets/tripadvisorlogo.png";
+import googleLogo from "../../assets/googlelogo.png";
 
 export default function HomePage() {
   return (

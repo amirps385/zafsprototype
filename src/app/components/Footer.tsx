@@ -4,14 +4,14 @@ import { Instagram, Facebook, Youtube, MessageCircle, Phone, Mail, MapPin, Chevr
 import { ZafsLogo } from "./ZafsLogo";
 
 // Logo imports
-const attaLogo = "https://placehold.co/100x100?text=Atta";
-const aptaLogo = "https://placehold.co/100x100?text=Apta";
-const tatoLogo = "https://placehold.co/100x100?text=Tato";
-const tripadvisorLogo = "https://placehold.co/100x100?text=TripAdvisor";
-const tanapaLogo = "https://placehold.co/100x100?text=Tanapa";
-const bcorpLogo = "https://placehold.co/100x100?text=BCorp";
-const indiahikeLogo = "https://placehold.co/100x100?text=IndiaHike";
-const tcaaLogo = "https://placehold.co/100x100?text=TCAA";
+import attaLogo from "../../assets/atta.png";
+import aptaLogo from "../../assets/apta.png";
+import tatoLogo from "../../assets/tato.png";
+import tripadvisorLogo from "../../assets/tripadvisorchoiceawards.png";
+import tanapaLogo from "../../assets/tanzanianationapark.png";
+import bcorpLogo from "../../assets/bcorp.png";
+import indiahikeLogo from "../../assets/indiahikes.png";
+import tcaaLogo from "../../assets/tcaa.png";
 
 const logos = [
   { id: "atta", src: attaLogo, title: "African Travel & Tourism Association" },

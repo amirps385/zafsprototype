@@ -3,10 +3,10 @@ import { motion, useScroll, useTransform, useSpring } from "motion/react";
 import { ArrowRight } from "lucide-react";
 import { Button } from "./ui/button";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
-const panel1ImgAsset = "https://placehold.co/400x300?text=Panel+1";
-const panel2ImgAsset = "https://placehold.co/400x300?text=Panel+2";
-const panel3ImgAsset = "https://placehold.co/400x300?text=Panel+3";
-const tatoLogoAsset = "https://placehold.co/100x100?text=Tato";
+import panel1ImgAsset from "../../assets/girrafe.png";
+import panel2ImgAsset from "../../assets/tiger.png";
+import panel3ImgAsset from "../../assets/girlonjeep.png";
+import tatoLogoAsset from "../../assets/tato.png";
 
 const panel1Img = panel1ImgAsset;
 const panel2Img = panel2ImgAsset;
